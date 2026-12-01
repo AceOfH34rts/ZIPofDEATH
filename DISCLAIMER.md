@@ -3,7 +3,7 @@
 
 ## Do not run this code
 
-`kidsgonnacry.cpp` is destructive.
+`.cpp` is destructive.
 
 ## Scope
 
